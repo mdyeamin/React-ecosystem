@@ -1,5 +1,12 @@
 import React from "react";
-import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from "recharts";
+import {
+  CartesianGrid,
+  Line,
+  LineChart,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 
 const studentsData = [
   { id: 1, name: "Rahim", math: 35, biology: 40, chemistry: 38, english: 45 }, // low
@@ -21,10 +28,10 @@ const Recharts = () => {
         responsive
         data={studentsData}
       >
-        <XAxis dataKey={"name"}/>
-        <CartesianGrid/>
-        <YAxis/>
-        <Tooltip/>
+        <XAxis dataKey={"name"} />
+        <CartesianGrid />
+        <YAxis />
+        <Tooltip />
         <Line dataKey={"math"}></Line>
         <Line dataKey={"chemistry"}></Line>
         <Line dataKey={"biology"}></Line>

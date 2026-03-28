@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Liam Anderson",
+    "age": 25,
+    "position": "Junior Developer",
+    "salary": { "salary": 30000, "bonus": 5000, "tips": 1200, "promotion": 2000 }
+  },
+  {
+    "id": 2,
+    "name": "Noah Schmidt",
+    "age": 30,
+    "position": "Senior Developer",
+    "salary": { "salary": 50000, "bonus": 7000, "tips": 1500, "promotion": 3000 }
+  },
+  {
+    "id": 3,
+    "name": "Oliver Dubois",
+    "age": 28,
+    "position": "Software Engineer",
+    "salary": { "salary": 45000, "bonus": 6000, "tips": 1000, "promotion": 2500 }
+  },
+  {
+    "id": 4,
+    "name": "Elena Rossi",
+    "age": 26,
+    "position": "Frontend Developer",
+    "salary": { "salary": 40000, "bonus": 5500, "tips": 900, "promotion": 2200 }
+  },
+  {
+    "id": 5,
+    "name": "Lucas Müller",
+    "age": 32,
+    "position": "Backend Developer",
+    "salary": { "salary": 55000, "bonus": 8000, "tips": 2000, "promotion": 3500 }
+  },
+  {
+    "id": 6,
+    "name": "Sofia García",
+    "age": 27,
+    "position": "Full Stack Developer",
+    "salary": { "salary": 42000, "bonus": 5200, "tips": 1100, "promotion": 2100 }
+  },
+  {
+    "id": 7,
+    "name": "Mateo Novak",
+    "age": 29,
+    "position": "Project Manager",
+    "salary": { "salary": 48000, "bonus": 6500, "tips": 1300, "promotion": 2700 }
+  },
+  {
+    "id": 8,
+    "name": "Emma Svensson",
+    "age": 24,
+    "position": "Intern",
+    "salary": { "salary": 20000, "bonus": 4800, "tips": 800, "promotion": 1800 }
+  },
+  {
+    "id": 9,
+    "name": "Alexander Petrov",
+    "age": 31,
+    "position": "Team Lead",
+    "salary": { "salary": 60000, "bonus": 7200, "tips": 1600, "promotion": 3200 }
+  },
+  {
+    "id": 10,
+    "name": "Daniel Kowalski",
+    "age": 23,
+    "position": "Junior Developer",
+    "salary": { "salary": 28000, "bonus": 4500, "tips": 700, "promotion": 1500 }
+  },
+  {
+    "id": 11,
+    "name": "Victor Moreau",
+    "age": 34,
+    "position": "CTO",
+    "salary": { "salary": 80000, "bonus": 9000, "tips": 2500, "promotion": 4000 }
+  },
+  {
+    "id": 12,
+    "name": "Marco Silva",
+    "age": 29,
+    "position": "DevOps Engineer",
+    "salary": { "salary": 47000, "bonus": 6300, "tips": 1400, "promotion": 2600 }
+  }
+]
