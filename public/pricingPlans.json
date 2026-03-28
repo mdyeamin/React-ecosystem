@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": "$50/mo",
+    "popular": false,
+    "features": [
+      "1 Website",
+      "10GB Storage",
+      "Basic Email Support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": "$100/mo",
+    "popular": true,
+    "features": [
+      "5 Websites",
+      "50GB Storage",
+      "Priority Email Support",
+      "Free SSL Certificate",
+      "Daily Backups"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": "$200/mo",
+    "popular": false,
+    "features": [
+      "Unlimited Websites",
+      "200GB Storage",
+      "24/7 Priority Support",
+      "Free SSL Certificate",
+      "Daily Backups",
+      "Advanced Security",
+      "Custom Domain Support",
+      "Analytics Dashboard"
+    ]
+  }
+]
